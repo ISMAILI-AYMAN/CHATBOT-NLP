@@ -1,21 +1,44 @@
 # Local RAG Chatbot with Ollama
 
-A fully local RAG (Retrieval Augmented Generation) chatbot that answers questions about the Employee Handbook using Ollama models. All processing happens locally - no API calls required.
+A fully local RAG (Retrieval Augmented Generation) chatbot that answers questions about documents using Ollama models. All processing happens locally - no API calls required, ensuring complete data privacy and zero cloud dependencies.
 
 ## Features
 
-- **Fully Local**: All processing done on your machine using Ollama
-- **Small Models**: Optimized for efficiency with lightweight models
+- **Fully Local**: All processing done on your machine using Ollama - no external API calls
+- **Small Models**: Optimized for efficiency with lightweight models (phi3:mini, llama3.2:1b, tinyllama)
 - **RAG Pipeline**: Retrieves relevant context from documents before generating answers
-- **Streaming Responses**: Real-time token streaming for better UX
-- **Conversation Memory**: Maintains context across multiple turns
-- **Web UI**: User-friendly Gradio interface
-- **Evaluation Tools**: Built-in testing and metrics
+- **Streaming Responses**: Real-time token streaming for better user experience
+- **Conversation Memory**: Maintains context across multiple turns of conversation
+- **Web UI**: User-friendly Streamlit interface with document upload support
+- **Multi-Format Support**: Process TXT, PDF, and Markdown files
+- **Evaluation Tools**: Built-in testing and metrics for performance evaluation
+- **Persistent Storage**: ChromaDB vector store persists across sessions
+
+## Quick Start
+
+```bash
+# 1. Install Ollama (if not already installed)
+curl -fsSL https://ollama.ai/install.sh | sh  # Linux/Mac
+# Or download from https://ollama.ai for Windows
+
+# 2. Pull required models
+ollama pull phi3:mini
+ollama pull nomic-embed-text
+
+# 3. Install Python dependencies
+pip install -r requirements.txt
+
+# 4. Run the application
+streamlit run ui.py
+```
+
+The application will automatically initialize the vector store with `data.txt` on first run.
 
 ## Prerequisites
 
 1. **Python 3.8+**
 2. **Ollama** installed and running
+3. **~3GB RAM** minimum (for phi3:mini + nomic-embed-text)
 
 ## Installation
 
@@ -87,12 +110,13 @@ The application will:
 
 ### Using the Interface
 
-1. **Ask Questions**: Type questions about the employee handbook in the chat input at the bottom
+1. **Ask Questions**: Type questions about your documents in the chat input at the bottom
 2. **Select Models**: Choose different LLM and embedding models from the sidebar dropdowns
-3. **View Context**: Expand "View Retrieved Context" to see what documents were retrieved for the last query
-4. **Clear Conversation**: Click "Clear Conversation" button in the sidebar to reset the conversation history
-5. **Streaming**: Responses stream in real-time as they're generated
-6. **Vector Store Info**: See the number of documents in the vector store in the sidebar
+3. **Upload Documents**: Use the file uploader in the sidebar to add new PDF, TXT, or MD files to the knowledge base
+4. **View Context**: Expand "View Retrieved Context" to see what documents were retrieved for the last query
+5. **Clear Conversation**: Click "Clear Conversation" button in the sidebar to reset the conversation history
+6. **Streaming**: Responses stream in real-time as they're generated
+7. **Vector Store Info**: See the number of documents in the vector store in the sidebar
 
 ### Example Questions
 
@@ -110,7 +134,13 @@ Test the pipeline with built-in evaluation:
 python evaluation.py
 ```
 
-This will run a suite of test queries and display performance metrics.
+This will run a suite of test queries and display performance metrics including:
+- Retrieval accuracy
+- Answer relevance
+- Response time
+- Test coverage
+
+Test data is located in the `tests/` directory.
 
 ## Configuration
 
@@ -125,21 +155,26 @@ Edit `config.py` to customize:
 ## Project Structure
 
 ```
-chatbot/
-├── data.txt              # Employee Handbook (knowledge base)
-├── config.py            # Configuration settings
-├── document_loader.py   # Load and split documents
-├── embeddings.py        # Generate embeddings via Ollama
-├── vector_store.py      # ChromaDB management
-├── retriever.py         # Similarity search
-├── memory.py            # Conversation history
-├── rag_chain.py         # RAG orchestration
-├── ui.py                # Streamlit interface
-├── evaluation.py        # Testing and metrics
-├── main.py              # Application entry point
-├── requirements.txt     # Python dependencies
-├── pipeline.md          # Architecture documentation
-└── README.md            # This file
+.
+├── data.txt                 # Primary knowledge base (Employee Handbook)
+├── config.py               # Configuration settings
+├── document_loader.py      # Load and split documents
+├── embeddings.py           # Generate embeddings via Ollama
+├── vector_store.py         # ChromaDB management
+├── retriever.py            # Similarity search and retrieval
+├── memory.py               # Conversation history management
+├── rag_chain.py            # RAG orchestration with streaming
+├── ui.py                   # Streamlit web interface
+├── evaluation.py           # Testing and metrics
+├── main.py                 # Application entry point
+├── requirements.txt        # Python dependencies
+├── pipeline.md             # Architecture documentation
+├── PROJECT_DESCRIPTION.md  # Detailed project overview
+├── tests/                  # Test files
+│   ├── test_qa_pairs.json  # Test question-answer pairs
+│   └── test_queries.txt    # Test queries
+├── Notebooks/              # Jupyter notebooks
+└── README.md               # This file
 ```
 
 ## Troubleshooting
@@ -184,6 +219,41 @@ If you run out of memory:
 ### For Best Quality (More RAM)
 - LLM: `phi3:mini`
 - Embedding: `mxbai-embed-large`
+
+## Architecture
+
+The system follows a standard RAG (Retrieval Augmented Generation) architecture:
+
+1. **Document Processing**: Documents are loaded, split into chunks with overlap, and metadata is extracted
+2. **Embedding Generation**: Chunks are converted to vectors using local embedding models via Ollama
+3. **Vector Storage**: Embeddings are stored in ChromaDB for fast similarity search
+4. **Retrieval**: User queries are embedded and matched against stored vectors using cosine similarity
+5. **Generation**: Retrieved context is combined with the query and conversation history, then sent to the LLM
+6. **Response**: The LLM generates an answer based on the retrieved context, streaming tokens in real-time
+
+For detailed architecture information, see [pipeline.md](pipeline.md).
+
+## Development
+
+### Running Tests
+
+```bash
+python evaluation.py
+```
+
+### Adding New Documents
+
+You can add documents in two ways:
+1. **Via UI**: Use the file uploader in the Streamlit interface sidebar
+2. **Manually**: Replace or append to `data.txt` and restart the application
+
+## Contributing
+
+This project is designed for local deployment and customization. Feel free to:
+- Modify `config.py` to adjust chunk sizes, retrieval parameters, or models
+- Extend `document_loader.py` to support additional file formats
+- Customize `rag_chain.py` to change the prompt template or RAG logic
+- Enhance `ui.py` to add new features to the interface
 
 ## License
 
