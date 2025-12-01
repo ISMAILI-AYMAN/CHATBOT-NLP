@@ -1,0 +1,141 @@
+=====================================================================
+GLOBAL TECH SOLUTIONS - EMPLOYEE HANDBOOK (2025 EDITION)
+
+SECTION 1: INTRODUCTION & EMPLOYMENT BASICS
+
+1.1 WELCOME
+Welcome to Global Tech Solutions (GTS). This handbook allows you to understand
+our policies, procedures, and benefits. It is intended to provide a comfortable
+and productive working environment for all employees.
+
+1.2 AT-WILL EMPLOYMENT
+Your employment with GTS is "at-will." This means that either you or the
+Company may terminate the employment relationship at any time, with or without
+cause or advance notice. No manager or representative of the Company, other
+than the CEO, has the authority to enter into any agreement for employment
+for a specified period of time.
+
+1.3 EQUAL OPPORTUNITY EMPLOYMENT
+GTS is an equal opportunity employer. We strictly prohibit discrimination
+based on race, color, religion, sex, sexual orientation, gender identity,
+national origin, veteran status, or disability status.
+
+SECTION 2: WORK SCHEDULES & ATTENDANCE
+
+2.1 STANDARD HOURS
+Our standard business hours are 9:00 AM to 5:00 PM, Monday through Friday.
+Employees are expected to be at their workstations or available online
+during these hours unless an alternative schedule has been approved by
+their direct supervisor.
+
+2.2 HYBRID WORK POLICY
+Employees are permitted to work remotely on Mondays and Fridays ("Flex Days").
+Tuesday, Wednesday, and Thursday are "Core Office Days" where in-person
+attendance is mandatory for collaboration.
+
+Exceptions:
+
+Engineering Team: May work fully remote during "Sprint Deep Work" weeks (Week 4 of the cycle).
+
+Sales Team: Exempt from office requirements if traveling for client meetings.
+
+2.3 ATTENDANCE & PUNCTUALITY
+If you are unable to report to work or will be late, you must notify your
+manager via Slack or Email by 8:30 AM. Three consecutive days of absence
+without notice will be considered job abandonment and voluntary resignation.
+
+SECTION 3: COMPENSATION & PAYROLL
+
+3.1 PAY PERIODS
+Employees are paid on a bi-weekly basis, every other Friday. If a payday
+falls on a bank holiday, payment will be issued on the preceding Thursday.
+
+3.2 OVERTIME (NON-EXEMPT EMPLOYEES)
+Non-exempt employees are eligible for overtime pay for hours worked exceeding
+40 hours in a single workweek. All overtime must be pre-approved by a manager.
+Overtime is calculated at 1.5 times the regular hourly rate.
+
+3.3 EXPENSE REIMBURSEMENT
+Business expenses must be submitted via the "Expensify" portal within 30 days
+of the transaction. Receipts are required for all expenses over $25.00.
+Reimbursable items include:
+
+Client meals (Cap: $75/person)
+
+Travel/Airfare (Economy class only)
+
+Home Office Stipend ($50/month for internet usage)
+
+SECTION 4: BENEFITS & LEAVE
+
+4.1 HEALTH INSURANCE
+Eligibility begins on the first day of the month following 30 days of employment.
+GTS covers 80% of premiums for the employee and 50% for dependents.
+Open enrollment occurs annually in November.
+
+4.2 PAID TIME OFF (PTO)
+PTO accrual is based on tenure:
+
+0-2 Years: 15 days per year (4.62 hours per pay period).
+
+3-5 Years: 20 days per year (6.15 hours per pay period).
+
+5+ Years: 25 days per year (7.69 hours per pay period).
+
+Carryover Policy: A maximum of 5 unused PTO days may be carried over into
+the next calendar year. These must be used by March 31st or they will be forfeited.
+
+4.3 SICK LEAVE
+Employees receive 5 dedicated sick days per year. These do not roll over
+and are not paid out upon termination. A doctor's note is required for
+sick leave exceeding 3 consecutive days.
+
+4.4 PARENTAL LEAVE
+GTS offers 12 weeks of fully paid parental leave for the birth or adoption
+of a child. This benefit applies to both primary and secondary caregivers
+who have been employed for at least 12 months.
+
+SECTION 5: CODE OF CONDUCT
+
+5.1 ANTI-HARASSMENT
+GTS is committed to providing a work environment free of sexual or other
+unlawful harassment. Harassment includes unwelcome verbal, visual, or physical
+conduct based on a person's protected status. Any incident should be reported
+immediately to HR or the anonymous Ethics Hotline (ext. 5555).
+
+5.2 DRESS CODE
+Our dress code is "Smart Casual." Jeans are permitted, but they must be clean
+and free of rips. During client meetings, business professional attire is expected.
+Prohibited items: Flip-flops, gym clothes, and clothing with offensive slogans.
+
+5.3 SOCIAL MEDIA POLICY
+Employees must not post confidential company information on social media.
+When posting about work, employees should clarify that their views are their
+own and do not represent GTS. Example disclaimer: "Opinions are my own."
+
+SECTION 6: IT & DATA SECURITY
+
+6.1 ACCEPTABLE USE
+Company computers and email systems are for business use. Minimal personal use
+is permitted (e.g., checking personal email during lunch), provided it does
+not interfere with productivity.
+
+6.2 PASSWORD POLICY
+Passwords must be changed every 90 days. They must contain at least 12 characters,
+including an uppercase letter, a number, and a symbol.
+
+6.3 DEVICE SECURITY
+Laptops must be locked when leaving your desk. Lost or stolen devices must
+be reported to IT Support (helpdesk@gts.com) within 1 hour of discovery to
+initiate a remote wipe.
+
+SECTION 7: SAFETY & EMERGENCY
+
+7.1 VISITOR POLICY
+All visitors must sign in at the front desk and wear a "Visitor" badge at all times.
+Employees must escort their guests while they are in secure areas.
+
+7.2 EMERGENCY EVACUATION
+In the event of a fire alarm, proceed immediately to the nearest exit.
+Do not use the elevators. The designated assembly point is the North Parking Lot,
+Section B. Do not re-enter the building until the "All Clear" is given by the Fire Marshall.
